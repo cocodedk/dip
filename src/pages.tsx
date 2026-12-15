@@ -4,6 +4,7 @@ import type { View, Action, Controller } from "./controller";
 import { s } from "./styles";
 import { Button, Row, Rules, ArchiveNotice } from "./components";
 import { termName } from "./data";
+import { HomeIntro } from "./home-intro";
 import { isTest, type Mode } from "./model";
 
 type Props = {
@@ -77,6 +78,7 @@ export function Home(props: Props) {
 				/>
 			</div>
 			<ArchiveNotice />
+			<HomeIntro />
 		</>
 	);
 }
