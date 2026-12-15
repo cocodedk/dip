@@ -1,5 +1,25 @@
 import { studySource } from "./data";
 
+export const homeIntro = {
+	title: "Hvad er Prøveklar?",
+	what: "Prøveklar er en gratis hjemmeside, hvor du kan øve dig til indfødsretsprøven. Du får 570 officielle spørgsmål fra 13 tidligere prøver, fra sommer 2020 til sommer 2026. Efter hvert svar kan du se det officielle svar og finde et link til den originale prøve.",
+	stepsTitle: "Sådan bruger du den",
+	steps: [
+		"Vælg Start dagens øvelse for at svare på 10 spørgsmål. Du behøver ingen konto.",
+		"Vælg Øv dig for at træne danske værdier, historie, samfund og kultur eller de spørgsmål, du svarede forkert på.",
+		"Vælg Prøver for at tage en hel tidligere prøve på 45 minutter.",
+		"Vælg Fremskridt for at se, hvordan det går.",
+	],
+	rules:
+		"For at bestå skal du have mindst 36 rigtige svar ud af 45 og mindst 4 rigtige ud af de 5 spørgsmål om værdier. Begge krav skal være opfyldt.",
+	privacy:
+		"Dine svar bliver kun gemt i din browser og sendes ikke til en server. Åbn siden med internet én gang, og vent på Klar offline. Derefter kan du øve uden internet.",
+	madeBy: "Prøveklar er lavet af",
+	madeByName: "cocode.dk",
+	madeByUrl: "https://cocode.dk/",
+	notOfficial: "og er ikke en officiel app.",
+} as const;
+
 export const about = {
 	title: "Om Prøveklar",
 	author: "Babak Bandpey",

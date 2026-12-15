@@ -50,6 +50,13 @@ export const s = stylex.create({
 		color: "#596F7B",
 	},
 	lead: { fontSize: 16, color: "#596F7B", lineHeight: 1.6, margin: "0 0 20px" },
+	steps: {
+		fontSize: 16,
+		color: "#596F7B",
+		lineHeight: 1.6,
+		margin: "0 0 20px",
+		paddingInlineStart: 22,
+	},
 	card: {
 		padding: 22,
 		backgroundColor: "#FFFFFF",
