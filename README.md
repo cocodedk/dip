@@ -102,4 +102,4 @@ i/         Research and sourced question bank
 
 Apache-2.0 applies to original code and project assets; official questions, answers and study material are excluded, with redistribution rights unverified as documented in [NOTICE](NOTICE) and [reuse rights](i/reuse-rights.md).
 
-Apache-2.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
+MITNC-1.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
