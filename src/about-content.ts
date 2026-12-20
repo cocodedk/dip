@@ -54,7 +54,7 @@ export const about = {
 		{
 			title: "Kildekode og rettigheder",
 			paragraphs: [
-				"Appens originale kode og egne filer er udgivet under Apache-2.0. Officielle spørgsmål, svar og læremateriale er ikke omfattet af den licens. Vilkårene for videreudgivelse af det officielle materiale er endnu ikke afklaret; se projektets NOTICE.",
+				"Appens originale kode og egne filer er udgivet under MITNC-1.0. Officielle spørgsmål, svar og læremateriale er ikke omfattet af den licens. Vilkårene for videreudgivelse af det officielle materiale er endnu ikke afklaret; se projektets NOTICE.",
 			],
 			link: {
 				label: "Læs NOTICE",

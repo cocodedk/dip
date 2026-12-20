@@ -304,7 +304,7 @@ try {
 				path === "/"
 					? html.text.includes("2020") && html.text.includes("2026")
 					: html.text.includes("Babak Bandpey") &&
-							html.text.includes("Apache-2.0"),
+							html.text.includes("MITNC-1.0"),
 			);
 			await page.screenshot({
 				path: `${dir}/no-js-${path === "/" ? "home" : "about"}.png`,
@@ -392,7 +392,7 @@ try {
 				"ingen konto",
 				"sendes ikke til en server",
 				"Klar offline",
-				"Apache-2.0",
+				"MITNC-1.0",
 				"ikke omfattet",
 				"NOTICE",
 			].every((text) => aboutText.includes(text)),

@@ -44,7 +44,7 @@ Online navigation fetches fresh HTML; offline navigation falls back to the insta
 - Spaced reviews, private XP and ranks; same-day repetition earns no extra XP, and rank requires recall on two different days.
 - Progress, active answers and the deadline persist locally. Export/import a JSON backup to move devices; reset requires confirmation. If storage is denied, practice continues in memory with a visible warning.
 
-This is a local practice tool, not an official test or a citizenship eligibility decision. Verbatim redistribution rights for official questions and answers remain unconfirmed; the Apache-2.0 license covers original application code and assets only, not official material, and no SIRI permission or endorsement is claimed (see [NOTICE](NOTICE) and [reuse rights](i/reuse-rights.md)). Research, source links, learning methods, limitations and reward decisions are in the [research vault](i/MEMORY.md).
+This is a local practice tool, not an official test or a citizenship eligibility decision. Verbatim redistribution rights for official questions and answers remain unconfirmed; the MITNC-1.0 license covers original application code and assets only, not official material, and no SIRI permission or endorsement is claimed (see [NOTICE](NOTICE) and [reuse rights](i/reuse-rights.md)). Research, source links, learning methods, limitations and reward decisions are in the [research vault](i/MEMORY.md).
 
 ## WebMCP and proof
 
@@ -100,6 +100,6 @@ i/         Research and sourced question bank
 
 ## License
 
-Apache-2.0 applies to original code and project assets; official questions, answers and study material are excluded, with redistribution rights unverified as documented in [NOTICE](NOTICE) and [reuse rights](i/reuse-rights.md).
+MITNC-1.0 applies to original code and project assets; official questions, answers and study material are excluded, with redistribution rights unverified as documented in [NOTICE](NOTICE) and [reuse rights](i/reuse-rights.md).
 
 MITNC-1.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)

@@ -46,7 +46,7 @@ Knapper og WebMCP bruger samme `Controller`; hvert view registrerer sine værkt�
 Browserbevis skal bruge rigtig Chromes WebMCP-værktøjer; Playwright åbner sider og tager screenshots.
 Se [README](README.md#webmcp-and-proof) for kommandoerne, og opdatér dokumentation ved adfærdsændringer.
 
-Original kode er Apache-2.0; officielle spørgsmål og materialer er undtaget, og deres videredistributionsrettigheder er uafklarede, se [NOTICE](NOTICE) og [rettighedsnotatet](i/reuse-rights.md).
+Original kode er MITNC-1.0; officielle spørgsmål og materialer er undtaget, og deres videredistributionsrettigheder er uafklarede, se [NOTICE](NOTICE) og [rettighedsnotatet](i/reuse-rights.md).
 Medtag aldrig hemmeligheder, intern sessionshukommelse eller personlige eksportfiler i en PR.
 
 ## Efter publicering
